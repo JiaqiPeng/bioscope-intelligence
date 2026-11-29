@@ -394,9 +394,9 @@ articles.unshift(...[
     ],
     "relatedArticles": [],
     "image": {
-      "src": "images/nov25-vertex-povetacicept.webp",
-      "thumbnail": "images/nov25-vertex-povetacicept.webp",
-      "width": 1672,
+      "src": "images/nov25-vertex-building.webp",
+      "thumbnail": "images/nov25-vertex-building.webp",
+      "width": 1671,
       "height": 941,
       "alt": "Vertex name and triangular logo on the glass facade of a modern building.",
       "caption": "User-supplied illustrative image; not documentary photography of the reported event."
@@ -552,9 +552,9 @@ articles.unshift(...[
     ],
     "relatedArticles": [],
     "image": {
-      "src": "images/nov25-gsk-ocean.webp",
-      "thumbnail": "images/nov25-gsk-ocean.webp",
-      "width": 1671,
+      "src": "images/nov25-gsk-laboratory.webp",
+      "thumbnail": "images/nov25-gsk-laboratory.webp",
+      "width": 1672,
       "height": 941,
       "alt": "Scientist in a GSK-branded laboratory coat pipetting liquid into a multiwell plate.",
       "caption": "User-supplied illustrative image; not documentary photography of the reported event."

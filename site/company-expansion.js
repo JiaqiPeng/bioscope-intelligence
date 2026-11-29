@@ -32,3 +32,6 @@ function companySearchText(c){return [c.name,c.full,c.hq,c.country,c.focus,...c.
 
 // Dated company source updates from the November 24 edition.
 applyNov24CompanyUpdates();
+
+// Dated November 25 source and program update.
+applyNov25CompanyUpdates();

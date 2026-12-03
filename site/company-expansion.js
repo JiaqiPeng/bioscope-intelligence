@@ -37,3 +37,6 @@ applyNov24CompanyUpdates();
 applyNov25CompanyUpdates();
 // Dated December 1 reporting source/program updates.
 applyDec1CompanyUpdates();
+
+// December 3 source and program updates.
+applyDec3CompanyUpdates();

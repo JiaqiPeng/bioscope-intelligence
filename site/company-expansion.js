@@ -40,3 +40,6 @@ applyDec1CompanyUpdates();
 
 // December 3 source and program updates.
 applyDec3CompanyUpdates();
+
+// December 3–4 regulatory program and source updates.
+applyDec4CompanyUpdates();

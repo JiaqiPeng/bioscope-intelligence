@@ -46,3 +46,5 @@ applyDec4CompanyUpdates();
 
 // December 6–8 source and program updates.
 applyDec8CompanyUpdates();
+
+applyDec9CompanyUpdates();

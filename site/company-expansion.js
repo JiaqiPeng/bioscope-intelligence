@@ -48,3 +48,5 @@ applyDec4CompanyUpdates();
 applyDec8CompanyUpdates();
 
 applyDec9CompanyUpdates();
+
+applyDec10CompanyUpdates();

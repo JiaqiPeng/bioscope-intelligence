@@ -68,3 +68,5 @@ applyDec17CompanyUpdates();
 applyDec20CompanyUpdates();
 
 applyDec21CompanyUpdates();
+
+applyDec22CompanyUpdates();
